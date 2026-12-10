@@ -1,0 +1,12 @@
+syntax = "proto3";
+
+package spitzli.provider.queue.v1;
+
+// Durable transport envelope. Queue providers acknowledge Publish after the
+// broker accepts the message. An ambiguous response may be retried with the
+// same ID. Consumers must deduplicate before applying side effects.
+message QueueMessage {
+  string message_id = 1;
+  string topic = 2;
+  bytes payload = 3;
+}

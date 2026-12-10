@@ -1,0 +1,15 @@
+syntax = "proto3";
+
+package spitzli.provider.common.v1;
+
+// Correlation supplied by Core. It is not an identity or an authorization
+// grant and must not be forwarded as an upstream credential.
+message RequestContext {
+  string request_id = 1;
+}
+
+// Cursor is opaque to Core. An empty value requests the first page.
+message PageRequest {
+  string cursor = 1;
+  uint32 limit = 2;
+}
