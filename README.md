@@ -12,3 +12,5 @@ cargo test --locked --workspace
 
 See [Spitzli Cloud documentation](https://docs.spitzli.cloud/) for the Core
 runtime and installation requirements.
+
+Source changes start in [Spitzli Cloud Core](https://github.com/spitzli/cloud) (crates/provider and crates/wire). This repository provides independently consumable release snapshots.
